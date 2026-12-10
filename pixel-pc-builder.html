@@ -1,0 +1,225 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pixel PC Builder — ChimmyChim</title>
+  <meta name="description" content="Pixel PC Builder is a pixel-powered PC building game in development by ChimmyChim. Build, upgrade, and show off custom machines.">
+  <meta name="theme-color" content="#d8dad2">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ChimmyChim">
+  <meta property="og:title" content="Pixel PC Builder — ChimmyChim">
+  <meta property="og:description" content="A pixel-powered PC building game in development. Build, upgrade, and show off custom machines.">
+  <meta property="og:image" content="assets/pixel-pc-builder/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Pixel PC Builder — pixel-art game page artwork">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pixel PC Builder — ChimmyChim">
+  <meta name="twitter:description" content="A pixel-powered PC building game in development.">
+  <meta name="twitter:image" content="assets/pixel-pc-builder/og-image.png">
+  <link rel="icon" href="Pictures/icon.png">
+  <script>
+    (function () {
+      if (new URLSearchParams(window.location.search).has("editor")) return;
+      if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      document.documentElement.classList.add("intro-pending");
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600&amp;family=Silkscreen:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/game.css">
+  <link rel="stylesheet" href="css/theme-game.css">
+</head>
+<body>
+  <div class="game-intro" id="game-intro" role="region" aria-label="Intro animation">
+
+    <video class="game-intro-video" id="game-intro-video" src="assets/pixel-pc-builder/PixelPCBuilderAnimation.webm" muted="" playsinline="" preload="auto" aria-hidden="true" tabindex="-1" disablepictureinpicture=""></video>
+    <p class="sr-only">Intro animation. Click anywhere or press Escape to skip.</p>
+  </div>
+
+  <a class="game-skip" href="#game-main">Skip to game page</a>
+
+  <header class="game-topbar">
+    <div class="game-wrap game-topbar-inner">
+      <div class="game-brand">
+        <span class="game-brand-mark">
+          <img src="Pictures/icon.png" alt="" width="32" height="32">
+        </span>
+        <span class="game-brand-copy">
+          <span class="game-brand-name" data-edit="game.brandName">Pixel PC Builder</span>
+          <span class="game-brand-sub" data-edit="game.brandSub">By ChimmyChim</span>
+        </span>
+      </div>
+
+      <a class="game-back" href="index.html#gallery" aria-label="Back to home">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"></path></svg>
+        <span><span class="game-back-prefix">Back to </span>Home</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="game-main" id="game-main" tabindex="-1">
+    <section class="game-wrap game-hero" aria-labelledby="game-title">
+      <div class="game-hero-copy">
+        <p class="pixel-eyebrow">
+          <span class="pixel-chip" data-edit="game.eyebrowChip">About The Game</span>
+        </p>
+
+        <h1 class="game-title" id="game-title"><span class="game-title-line" data-edit="game.titleLine1">Pixel PC</span><br><span class="game-title-accent" data-edit="game.titleLine2">Builder</span></h1>
+        <p class="game-tagline" data-edit="game.tagline">A low-poly, pixelated PC-building game.</p>
+        <p class="game-lede" data-edit="game.lede">Build, upgrade, and profit off your custom machines from the board up. Pixel PC Builder is currently under development — this page will grow alongside it.</p>
+
+        <div class="game-actions">
+          <a class="pixel-button pixel-button--primary" href="https://www.youtube.com/@ChimmyChimChannel" target="_blank" rel="noopener" data-edit-url="game.primaryUrl">
+            <span class="pixel-button-label" data-edit="game.primaryLabel">Follow the development</span>
+            <span class="pixel-button-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="pixel-button pixel-button--patreon" href="https://www.patreon.com/ChimmyChim" target="_blank" rel="noopener" data-edit-url="game.patreonUrl">
+            <svg class="patreon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.957 7.21c-.004-3.064-2.391-5.576-5.191-6.482-3.478-1.125-8.064-.962-11.384.604C2.357 3.231 1.093 7.391 1.046 11.54c-.039 3.411.302 12.396 5.369 12.46 3.765.047 4.326-4.804 6.068-7.141 1.24-1.662 2.836-2.132 4.801-2.618 3.376-.836 5.678-3.501 5.673-7.031Z"></path></svg>
+            <span class="pixel-button-label">Patreon</span>
+          </a>
+        </div>
+
+        <dl class="game-specs">
+          <div>
+            <dt>Status</dt>
+            <dd data-edit="game.statusValue">In development</dd>
+          </div>
+          <div>
+            <dt>Platform</dt>
+            <dd data-edit="game.platformValue">Windows, Linux, and Android.</dd>
+          </div>
+          <div>
+            <dt>Made by</dt>
+            <dd data-edit="game.madeByValue">ChimmyChim</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="game-hero-art">
+        <div class="game-frame game-gallery" id="game-gallery" role="region" aria-roledescription="carousel" aria-label="Pixel PC Builder screenshots">
+          <div class="game-frame-bar">
+            <span>Screenshots</span>
+            <span class="game-gallery-count" id="game-gallery-count">01 / 06</span>
+          </div>
+          <div class="game-gallery-viewport">
+            <div class="game-gallery-track" id="game-gallery-track"><figure class="game-gallery-slide" role="group" aria-roledescription="slide" aria-label="Screenshot 1 of 6"><img src="Pictures/pixelpcbuilder1.png" alt="A PC tower, monitor, and component boxes on a desk in Pixel PC Builder." loading="eager" decoding="async" draggable="false"></figure><figure class="game-gallery-slide" role="group" aria-roledescription="slide" aria-label="Screenshot 2 of 6"><img src="Pictures/pixelpcbuilder2.png" alt="Cables being routed across a desk toward a PC tower in Pixel PC Builder." loading="lazy" decoding="async" draggable="false"></figure><figure class="game-gallery-slide" role="group" aria-roledescription="slide" aria-label="Screenshot 3 of 6"><img src="Pictures/pixelpcbuilder3.png" alt="An open PC case showing installed components beside a monitor and parts boxes." loading="lazy" decoding="async" draggable="false"></figure><figure class="game-gallery-slide" role="group" aria-roledescription="slide" aria-label="Screenshot 4 of 6"><img src="Pictures/pixelpcbuilder4.png" alt="Close-up of component boxes for motherboards, memory, and power supplies." loading="lazy" decoding="async" draggable="false"></figure><figure class="game-gallery-slide" role="group" aria-roledescription="slide" aria-label="Screenshot 5 of 6"><img src="Pictures/pixelpcbuilder5.png" alt="A monitor showing terminal text in Pixel PC Builder." loading="lazy" decoding="async" draggable="false"></figure><figure class="game-gallery-slide" role="group" aria-roledescription="slide" aria-label="Screenshot 6 of 6"><img src="Pictures/pixelpcbuilder6.png" alt="A monitor prompting the player to use the monitor, with cables on the desk." loading="lazy" decoding="async" draggable="false"></figure></div>
+            <span class="game-scanlines" aria-hidden="true"></span>
+            <button class="game-gallery-expand" id="game-gallery-expand" type="button" aria-label="Open screenshot 1 of 6 full size"></button>
+            <button class="game-gallery-arrow game-gallery-arrow--prev" id="game-gallery-prev" type="button" aria-label="Previous screenshot">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"></path></svg>
+            </button>
+            <button class="game-gallery-arrow game-gallery-arrow--next" id="game-gallery-next" type="button" aria-label="Next screenshot">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"></path></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="game-wrap game-plans" aria-labelledby="plans-title">
+      <div class="game-section-head">
+        <h2 id="plans-title" data-edit="game.plansHeading">Build, Upgrade, and Profit.</h2>
+        <p data-edit="game.plansLede">The game is in development, but these are the features that will be in it.</p>
+      </div>
+
+      <div class="game-plan-grid">
+        <article class="game-plan-card">
+          <div class="game-plan-top">
+            <span class="game-plan-num">01</span>
+            <span class="game-plan-icon" aria-hidden="true">
+              <img src="Pictures/d1.png" alt="" width="16" height="16" loading="lazy" decoding="async">
+            </span>
+          </div>
+          <h3 data-edit="game.plan1Title">Build</h3>
+          <p data-edit="game.plan1Body">Pick your parts, balance the budget, and put together a machine.</p>
+        </article>
+
+        <article class="game-plan-card">
+          <div class="game-plan-top">
+            <span class="game-plan-num">02</span>
+            <span class="game-plan-icon" aria-hidden="true">
+              <img src="Pictures/d2.png" alt="" width="16" height="16" loading="lazy" decoding="async">
+            </span>
+          </div>
+          <h3 data-edit="game.plan2Title">Upgrade</h3>
+          <p data-edit="game.plan2Body">Continue making your computers better by swapping in higher-end new and used parts.</p>
+        </article>
+
+        <article class="game-plan-card">
+          <div class="game-plan-top">
+            <span class="game-plan-num">03</span>
+            <span class="game-plan-icon" aria-hidden="true">
+              <img src="Pictures/d3.png" alt="" width="16" height="16" loading="lazy" decoding="async">
+            </span>
+          </div>
+          <h3 data-edit="game.plan3Title">Profit</h3>
+          <p data-edit="game.plan3Body">Turn them into crypto miners to earn cash for your next workspace or PC.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="game-wrap">
+      <div class="game-devnote">
+        <div class="game-devnote-copy">
+          <h2 data-edit="game.devHeading">Under development.</h2>
+          <p data-edit="game.devBody">Pixel PC Builder is an early work in progress. Follow my channel for devlogs, behind-the-scenes content, and a good look at the game's future. Perhaps even support my work on Patreon.</p>
+        </div>
+        <div class="game-devnote-actions">
+          <a class="pixel-button pixel-button--on-dark" href="https://www.youtube.com/@ChimmyChimChannel" target="_blank" rel="noopener" data-edit-url="game.devUrl">
+            <span class="pixel-button-label" data-edit="game.devLabel">Follow the devlogs</span>
+            <span class="pixel-button-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="pixel-button pixel-button--patreon-dark" href="https://www.patreon.com/ChimmyChim" target="_blank" rel="noopener" data-edit-url="game.patreonUrl">
+            <svg class="patreon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.957 7.21c-.004-3.064-2.391-5.576-5.191-6.482-3.478-1.125-8.064-.962-11.384.604C2.357 3.231 1.093 7.391 1.046 11.54c-.039 3.411.302 12.396 5.369 12.46 3.765.047 4.326-4.804 6.068-7.141 1.24-1.662 2.836-2.132 4.801-2.618 3.376-.836 5.678-3.501 5.673-7.031Z"></path></svg>
+            <span class="pixel-button-label">Patreon</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="game-wrap" aria-labelledby="ai-disclosure-title">
+      <div class="game-ai-disclosure">
+        <div class="game-ai-heading">
+          <img class="game-ai-warning" src="Pictures/warn.png" alt="" width="16" height="16" loading="lazy" decoding="async">
+          <h2 id="ai-disclosure-title" data-edit="game.aiHeading">AI Disclosure</h2>
+        </div>
+        <p data-edit="game.aiBody">All game design, mechanics, and creative direction are my own. I used a large language model via OpenCode as a coding assistant to speed up development on parts of the code; my code isn't used to train the model. I reviewed, edited, and tested all AI-assisted code myself. No AI-generated graphics, sound, or text/dialogue is included.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="game-footer">
+    <div class="game-wrap game-footer-inner">
+      <span class="game-footer-brand">
+        <img src="Pictures/icon.png" alt="" width="20" height="20">
+        Pixel PC Builder <span aria-hidden="true">//</span> ChimmyChim
+      </span>
+      <span class="game-footer-copy">© <span id="game-year">2026</span> ChimmyChim.</span>
+    </div>
+  </footer>
+
+  <dialog class="game-lightbox" id="game-lightbox" aria-labelledby="game-lightbox-title">
+    <div class="game-lightbox-shell">
+      <div class="game-lightbox-toolbar">
+        <h2 class="game-lightbox-title" id="game-lightbox-title">Screenshot viewer</h2>
+        <div class="game-lightbox-controls">
+          <button type="button" id="game-lightbox-zoom-out" aria-label="Zoom out">-</button>
+          <span class="game-lightbox-zoom" id="game-lightbox-zoom" aria-live="polite">100%</span>
+          <button type="button" id="game-lightbox-zoom-in" aria-label="Zoom in">+</button>
+          <button type="button" id="game-lightbox-reset">Reset</button>
+          <button type="button" class="game-lightbox-close" id="game-lightbox-close">Close</button>
+        </div>
+      </div>
+      <div class="game-lightbox-stage" id="game-lightbox-stage">
+        <img class="game-lightbox-image" id="game-lightbox-image" alt="" draggable="false">
+      </div>
+      <p class="game-lightbox-hint">Scroll or use + / - to zoom. Drag to pan.</p>
+    </div>
+  </dialog>
+
+  <script src="js/game.js"></script>
+
+
+</body></html>
