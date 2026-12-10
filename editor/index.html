@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Site Studio — ChimmyChim</title>
+  <link rel="stylesheet" href="/editor/editor.css">
+</head>
+<body>
+  <header class="studio-topbar">
+    <div class="studio-brand">
+      <span class="studio-brand-mark">CH</span>
+      <span class="studio-brand-copy">
+        <strong>ChimmyChim</strong>
+        <small>Site Studio</small>
+      </span>
+    </div>
+
+    <div class="studio-actions">
+      <div class="studio-segmented" id="page-switch" aria-label="Preview page">
+        <button type="button" data-page="home" class="is-active">Home</button>
+        <button type="button" data-page="game">Game</button>
+      </div>
+
+      <div class="studio-segmented" id="viewport-switch" aria-label="Preview width">
+        <button type="button" data-viewport="desktop" class="is-active">Desktop</button>
+        <button type="button" data-viewport="tablet">Tablet</button>
+        <button type="button" data-viewport="mobile">Mobile</button>
+      </div>
+
+      <a class="studio-live-link" id="open-live" href="/" target="_blank" rel="noopener">Open page ↗</a>
+      <button class="studio-save" id="save" type="button">Save changes</button>
+    </div>
+  </header>
+
+  <div class="studio-layout">
+    <aside class="studio-sidebar">
+      <nav class="studio-tabs" id="studio-tabs" aria-label="Editor sections">
+        <button type="button" data-tab="content" class="is-active">Content</button>
+        <button type="button" data-tab="theme">Theme</button>
+        <button type="button" data-tab="sections">Sections</button>
+        <button type="button" data-tab="screenshots">Screenshots</button>
+      </nav>
+
+      <div class="studio-panel-scroll">
+        <div class="studio-panel" id="panel-content"></div>
+        <div class="studio-panel" id="panel-theme" hidden></div>
+        <div class="studio-panel" id="panel-sections" hidden></div>
+        <div class="studio-panel" id="panel-news" hidden></div>
+        <div class="studio-panel" id="panel-screenshots" hidden></div>
+      </div>
+    </aside>
+
+    <main class="studio-preview">
+      <div class="preview-bar">
+        <span class="preview-dot" aria-hidden="true"></span>
+        <span class="preview-url" id="preview-url">/</span>
+        <span class="preview-label">Live preview</span>
+      </div>
+      <div class="preview-canvas" id="preview-canvas" data-viewport="desktop">
+        <iframe id="preview" title="Website preview"></iframe>
+      </div>
+    </main>
+  </div>
+
+  <div class="studio-toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/editor/editor.js"></script>
+</body>
+</html>

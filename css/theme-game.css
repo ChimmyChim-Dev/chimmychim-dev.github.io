@@ -1,0 +1,17 @@
+/* ==========================================================================
+   Site Studio overrides — Pixel PC Builder
+   Edited by the local Site Studio. The base design lives in css/game.css.
+   ========================================================================== */
+
+:root {
+  --paper: #dbdbdb;
+  --panel: #eef0e9;
+  --ink: #14241a;
+  --pcb: #0a6f41;
+  --pcb-bright: #00c86a;
+  --mint: #bdf7d5;
+}
+
+[data-editor-hidden="true"] {
+  display: none !important;
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="mark-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0e1b13"/>
+      <stop offset="1" stop-color="#050806"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7dffc0"/>
+      <stop offset=".45" stop-color="#00ff85"/>
+      <stop offset="1" stop-color="#00b45f"/>
+    </linearGradient>
+    <filter id="mark-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#mark-bg)"/>
+  <g transform="translate(5.1 4.9) scale(0.4)">
+    <path fill="url(#mark)" filter="url(#mark-glow)" opacity=".7" d="M67.668539,130.51685 V 100.85393 L 34.946629,68.132023 67.761235,35.317416 100.29775,67.853932 h 29.84832 L 67.761235,5.4691009 5.2837079,67.946629 Z"/>
+    <path fill="url(#mark)" d="M67.668539,130.51685 V 100.85393 L 34.946629,68.132023 67.761235,35.317416 100.29775,67.853932 h 29.84832 L 67.761235,5.4691009 5.2837079,67.946629 Z"/>
+    <path fill="#00ff85" d="M53.092595,67.774991 67.774991,82.45739 82.260751,67.971632 67.840539,53.55142 Z"/>
+  </g>
+</svg>

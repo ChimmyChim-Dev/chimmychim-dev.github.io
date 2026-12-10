@@ -1,0 +1,17 @@
+/* ==========================================================================
+   Site Studio overrides — main site
+   Edited by the local Site Studio. The base design lives in css/style.css.
+   ========================================================================== */
+
+:root {
+  --green: #00ff85;
+  --green-bright: #7dffc0;
+  --bg: #050806;
+  --surface: #0a110d;
+  --text: #e9f5ee;
+  --muted: #8aa294;
+}
+
+[data-editor-hidden="true"] {
+  display: none !important;
+}

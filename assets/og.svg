@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071009"/>
+      <stop offset=".55" stop-color="#050906"/>
+      <stop offset="1" stop-color="#040705"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".76" cy=".35" r=".62">
+      <stop offset="0" stop-color="#00ff85" stop-opacity=".2"/>
+      <stop offset=".5" stop-color="#00b45f" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#00ff85" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="logo-grad" x1="850" y1="120" x2="1120" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8affc8"/>
+      <stop offset=".42" stop-color="#00ff85"/>
+      <stop offset="1" stop-color="#009e58" stop-opacity=".25"/>
+    </linearGradient>
+    <linearGradient id="hairline" x1="84" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00ff85"/>
+      <stop offset="1" stop-color="#00ff85" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#00ff85" stroke-opacity=".05"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="tiny" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <g stroke="#00ff85" stroke-opacity=".14" fill="none">
+    <rect x="782" y="87" width="456" height="456" transform="rotate(45 1010 315)"/>
+    <rect x="839" y="144" width="342" height="342" transform="rotate(45 1010 315)" stroke-opacity=".08"/>
+  </g>
+
+  <g transform="translate(940 300) scale(2.35) translate(-67.7 -68)">
+    <path fill="url(#logo-grad)" filter="url(#soft)" opacity=".55" d="M67.668539,130.51685 V 100.85393 L 34.946629,68.132023 67.761235,35.317416 100.29775,67.853932 h 29.84832 L 67.761235,5.4691009 5.2837079,67.946629 Z"/>
+    <path fill="url(#logo-grad)" d="M67.668539,130.51685 V 100.85393 L 34.946629,68.132023 67.761235,35.317416 100.29775,67.853932 h 29.84832 L 67.761235,5.4691009 5.2837079,67.946629 Z"/>
+    <path fill="#00ff85" filter="url(#tiny)" d="M53.092595,67.774991 67.774991,82.45739 82.260751,67.971632 67.840539,53.55142 Z"/>
+  </g>
+
+  <g transform="translate(84 66) scale(0.56) translate(-5.28 -5.47)">
+    <path fill="url(#logo-grad)" d="M67.668539,130.51685 V 100.85393 L 34.946629,68.132023 67.761235,35.317416 100.29775,67.853932 h 29.84832 L 67.761235,5.4691009 5.2837079,67.946629 Z"/>
+    <path fill="#00ff85" d="M53.092595,67.774991 67.774991,82.45739 82.260751,67.971632 67.840539,53.55142 Z"/>
+  </g>
+
+  <g font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">
+    <text x="162" y="101" fill="#00ff85" font-size="14" font-weight="bold" letter-spacing="5">CHIMMYCHIM</text>
+    <text x="162" y="123" fill="#7f978a" font-size="11" letter-spacing="4">GAME DEVELOPMENT</text>
+
+    <text x="84" y="286" fill="#ecf8f1" font-size="78" font-weight="bold" letter-spacing="4">CHIMMYCHIM</text>
+    <rect x="84" y="318" width="230" height="2" fill="url(#hairline)"/>
+    <text x="84" y="368" fill="#00ff85" font-size="19" font-weight="bold" letter-spacing="7">LATEST NEWS &amp; VIDEOS</text>
+
+    <text x="84" y="438" fill="#9db2a6" font-size="23" letter-spacing=".5">Devlogs, announcements, and new videos</text>
+    <text x="84" y="474" fill="#9db2a6" font-size="23" letter-spacing=".5">from the workshop.</text>
+
+    <text x="84" y="566" fill="#647d6e" font-size="13" font-weight="bold" letter-spacing="3.5">YOUTUBE · PATREON · BLUESKY · TIKTOK</text>
+    <text x="1116" y="566" fill="#00ff85" font-size="13" font-weight="bold" letter-spacing="3.5" text-anchor="end">CHIMMYCHIM</text>
+  </g>
+</svg>

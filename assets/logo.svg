@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 135.46666 135.46667" role="img" aria-label="ChimmyChim logo">
+  <defs>
+    <linearGradient id="logo-main" x1="22.805653" y1="24.624628" x2="112.62414" y2="111.36133" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00ff85"/>
+      <stop offset=".55" stop-color="#00e878"/>
+      <stop offset="1" stop-color="#00ff85" stop-opacity=".06"/>
+    </linearGradient>
+    <linearGradient id="logo-core" x1="76.453598" y1="79.651772" x2="58.899754" y2="56.357033" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00ff85" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#00ff85"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#logo-main)" d="M 67.668539,130.51685 V 100.85393 L 34.946629,68.132023 67.761235,35.317416 100.29775,67.853932 h 29.84832 L 67.761235,5.4691009 5.2837079,67.946629 Z"/>
+  <path fill="url(#logo-core)" d="M 53.092595,67.774991 67.774991,82.45739 82.260751,67.971632 67.840539,53.55142 Z"/>
+</svg>
